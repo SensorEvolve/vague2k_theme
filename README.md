@@ -2,8 +2,8 @@
 
 <br/>
 
-<img src="code.png" alt="Vague2k Theme Preview" width="100%"/>
 <img src="code_large.png" alt="Vague2k Theme Preview" width="100%"/>
+<img src="code.png" alt="Vague2k Theme Preview" width="100%"/>
 
 <br/>
 <br/>
