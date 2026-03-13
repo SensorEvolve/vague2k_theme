@@ -1,8 +1,8 @@
 {
-  "name": "raven-rosepine-dark",
-  "displayName": "Raven - Rosé Pine Dark",
-  "description": "A darker variant of Rosé Pine — deep as night, refined as dusk.",
-  "version": "1.0.4",
+  "name": "vague2k",
+  "displayName": "Vague2k",
+  "description": "A VS Code port of the Vague2k Neovim theme — muted, dark, and refined.",
+  "version": "1.0.1",
   "publisher": "SensorEvolve",
   "engines": {
     "vscode": "^1.70.0"
@@ -11,11 +11,12 @@
     "Themes"
   ],
   "keywords": [
-    "rose pine",
-    "raven",
+    "vague2k",
+    "vague",
     "dark",
     "theme",
-    "color theme"
+    "color theme",
+    "neovim"
   ],
   "galleryBanner": {
     "color": "#050301",
@@ -24,15 +25,15 @@
   "contributes": {
     "themes": [
       {
-        "label": "Raven",
+        "label": "Vague2k",
         "uiTheme": "vs-dark",
-        "path": "./themes/raven-color-theme.json"
+        "path": "./themes/vague2k-color-theme.json"
       }
     ]
   },
   "icon": "icon.png",
   "repository": {
     "type": "git",
-    "url": "https://github.com/SensorEvolve/raven.git"
+    "url": "https://github.com/SensorEvolve/vague2k_theme.git"
   }
 }

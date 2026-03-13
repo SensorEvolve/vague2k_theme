@@ -1,3 +1,7 @@
 .vscode/**
+.claude/**
 .gitignore
+CLAUDE.md
 *.md
+code-snapshot.png
+Vague_Reference_Colors.png
